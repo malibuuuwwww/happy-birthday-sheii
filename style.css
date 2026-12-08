@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFB6C1;
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Kotak utama berwarna krem */
+.card-container {
+    background-color: #FFFAFA;
+    width: 100%;
+    max-width: 1000px;
+    padding: 40px 60px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Menu Navigasi */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 50px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #5c1a1b;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    opacity: 0.7;
+}
+
+/* Mengatur Teks & Foto agar berdampingan */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Kolom Kiri (Teks) */
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-family: 'Fraunces', serif;
+    color: #5c1a1b;
+    font-size: 46px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #5c1a1b;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 400px;
+}
+
+/* Tombol "Explore My Work" */
+.btn-primary {
+    display: inline-block;
+    background-color: #5c1a1b;
+    color: #fbf6eb;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #3e1011;
+}
+
+/* Kolom Kanan (Foto) */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    /* Memberi efek bayangan lembut mengikuti bentuk foto PNG transparan */
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.15));
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+    .card-container {
+        padding: 30px 25px;
+    }
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .hero-text p {
+        margin: 0 auto 25px auto;
+    }
+}
+
+
